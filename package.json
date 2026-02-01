@@ -1,0 +1,47 @@
+{
+  "name": "nxt-trends-specific-product-details-reactjs-main",
+  "version": "1.0.0",
+  "description": "In this project, let's build a **Nxt Trendz - Specific Product Details** app by applying the concepts we have learned till now.",
+  "main": "index.js",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "js-cookie": "3.0.5",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-icons": "5.5.0",
+    "react-loader-spinner": "4.0.0",
+    "react-router-dom": "5.3.4",
+    "react-scripts": "5.0.1"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "babel-eslint": "10.1.0",
+    "eslint": "8.57.1",
+    "eslint-config-airbnb": "19.0.4",
+    "eslint-config-prettier": "10.1.8",
+    "eslint-plugin-import": "2.32.0",
+    "eslint-plugin-jsx-a11y": "6.10.2",
+    "eslint-plugin-prettier": "5.5.5",
+    "eslint-plugin-react": "7.37.5",
+    "eslint-plugin-react-hooks": "4.6.2"
+  }
+}
